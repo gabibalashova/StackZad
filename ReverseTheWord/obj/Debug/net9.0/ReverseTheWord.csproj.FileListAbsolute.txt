@@ -1,0 +1,14 @@
+F:\GABI\Visual studio\StackQueue7\ReverseTheWord\bin\Debug\net9.0\ReverseTheWord.exe
+F:\GABI\Visual studio\StackQueue7\ReverseTheWord\bin\Debug\net9.0\ReverseTheWord.deps.json
+F:\GABI\Visual studio\StackQueue7\ReverseTheWord\bin\Debug\net9.0\ReverseTheWord.runtimeconfig.json
+F:\GABI\Visual studio\StackQueue7\ReverseTheWord\bin\Debug\net9.0\ReverseTheWord.dll
+F:\GABI\Visual studio\StackQueue7\ReverseTheWord\bin\Debug\net9.0\ReverseTheWord.pdb
+F:\GABI\Visual studio\StackQueue7\ReverseTheWord\obj\Debug\net9.0\ReverseTheWord.GeneratedMSBuildEditorConfig.editorconfig
+F:\GABI\Visual studio\StackQueue7\ReverseTheWord\obj\Debug\net9.0\ReverseTheWord.AssemblyInfoInputs.cache
+F:\GABI\Visual studio\StackQueue7\ReverseTheWord\obj\Debug\net9.0\ReverseTheWord.AssemblyInfo.cs
+F:\GABI\Visual studio\StackQueue7\ReverseTheWord\obj\Debug\net9.0\ReverseTheWord.csproj.CoreCompileInputs.cache
+F:\GABI\Visual studio\StackQueue7\ReverseTheWord\obj\Debug\net9.0\ReverseTheWord.dll
+F:\GABI\Visual studio\StackQueue7\ReverseTheWord\obj\Debug\net9.0\refint\ReverseTheWord.dll
+F:\GABI\Visual studio\StackQueue7\ReverseTheWord\obj\Debug\net9.0\ReverseTheWord.pdb
+F:\GABI\Visual studio\StackQueue7\ReverseTheWord\obj\Debug\net9.0\ReverseTheWord.genruntimeconfig.cache
+F:\GABI\Visual studio\StackQueue7\ReverseTheWord\obj\Debug\net9.0\ref\ReverseTheWord.dll

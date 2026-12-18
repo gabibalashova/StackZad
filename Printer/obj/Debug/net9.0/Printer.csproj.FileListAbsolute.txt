@@ -1,0 +1,14 @@
+F:\GABI\Visual studio\StackQueue7\Printer\bin\Debug\net9.0\Printer.exe
+F:\GABI\Visual studio\StackQueue7\Printer\bin\Debug\net9.0\Printer.deps.json
+F:\GABI\Visual studio\StackQueue7\Printer\bin\Debug\net9.0\Printer.runtimeconfig.json
+F:\GABI\Visual studio\StackQueue7\Printer\bin\Debug\net9.0\Printer.dll
+F:\GABI\Visual studio\StackQueue7\Printer\bin\Debug\net9.0\Printer.pdb
+F:\GABI\Visual studio\StackQueue7\Printer\obj\Debug\net9.0\Printer.GeneratedMSBuildEditorConfig.editorconfig
+F:\GABI\Visual studio\StackQueue7\Printer\obj\Debug\net9.0\Printer.AssemblyInfoInputs.cache
+F:\GABI\Visual studio\StackQueue7\Printer\obj\Debug\net9.0\Printer.AssemblyInfo.cs
+F:\GABI\Visual studio\StackQueue7\Printer\obj\Debug\net9.0\Printer.csproj.CoreCompileInputs.cache
+F:\GABI\Visual studio\StackQueue7\Printer\obj\Debug\net9.0\Printer.dll
+F:\GABI\Visual studio\StackQueue7\Printer\obj\Debug\net9.0\refint\Printer.dll
+F:\GABI\Visual studio\StackQueue7\Printer\obj\Debug\net9.0\Printer.pdb
+F:\GABI\Visual studio\StackQueue7\Printer\obj\Debug\net9.0\Printer.genruntimeconfig.cache
+F:\GABI\Visual studio\StackQueue7\Printer\obj\Debug\net9.0\ref\Printer.dll

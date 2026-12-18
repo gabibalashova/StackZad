@@ -1,0 +1,14 @@
+F:\GABI\Visual studio\StackQueue7\TechnicalCentre\bin\Debug\net9.0\TechnicalCentre.exe
+F:\GABI\Visual studio\StackQueue7\TechnicalCentre\bin\Debug\net9.0\TechnicalCentre.deps.json
+F:\GABI\Visual studio\StackQueue7\TechnicalCentre\bin\Debug\net9.0\TechnicalCentre.runtimeconfig.json
+F:\GABI\Visual studio\StackQueue7\TechnicalCentre\bin\Debug\net9.0\TechnicalCentre.dll
+F:\GABI\Visual studio\StackQueue7\TechnicalCentre\bin\Debug\net9.0\TechnicalCentre.pdb
+F:\GABI\Visual studio\StackQueue7\TechnicalCentre\obj\Debug\net9.0\TechnicalCentre.GeneratedMSBuildEditorConfig.editorconfig
+F:\GABI\Visual studio\StackQueue7\TechnicalCentre\obj\Debug\net9.0\TechnicalCentre.AssemblyInfoInputs.cache
+F:\GABI\Visual studio\StackQueue7\TechnicalCentre\obj\Debug\net9.0\TechnicalCentre.AssemblyInfo.cs
+F:\GABI\Visual studio\StackQueue7\TechnicalCentre\obj\Debug\net9.0\TechnicalCentre.csproj.CoreCompileInputs.cache
+F:\GABI\Visual studio\StackQueue7\TechnicalCentre\obj\Debug\net9.0\TechnicalCentre.dll
+F:\GABI\Visual studio\StackQueue7\TechnicalCentre\obj\Debug\net9.0\refint\TechnicalCentre.dll
+F:\GABI\Visual studio\StackQueue7\TechnicalCentre\obj\Debug\net9.0\TechnicalCentre.pdb
+F:\GABI\Visual studio\StackQueue7\TechnicalCentre\obj\Debug\net9.0\TechnicalCentre.genruntimeconfig.cache
+F:\GABI\Visual studio\StackQueue7\TechnicalCentre\obj\Debug\net9.0\ref\TechnicalCentre.dll

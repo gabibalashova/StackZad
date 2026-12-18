@@ -1,0 +1,143 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\GABI\\Visual studio\\StackQueue7\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{71E75BF7-1EB4-4F87-892B-5C1F7031CF49}|TechnicalCentre\\TechnicalCentre.csproj|f:\\gabi\\visual studio\\stackqueue7\\technicalcentre\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71E75BF7-1EB4-4F87-892B-5C1F7031CF49}|TechnicalCentre\\TechnicalCentre.csproj|solutionrelative:technicalcentre\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93BED45B-226D-48C1-BF3B-EBD891386D7C}|Skobi\\Skobi.csproj|f:\\gabi\\visual studio\\stackqueue7\\skobi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93BED45B-226D-48C1-BF3B-EBD891386D7C}|Skobi\\Skobi.csproj|solutionrelative:skobi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{800011D8-8EE4-4CE4-879A-C2277F5526D8}|Printer\\Printer.csproj|f:\\gabi\\visual studio\\stackqueue7\\printer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{800011D8-8EE4-4CE4-879A-C2277F5526D8}|Printer\\Printer.csproj|solutionrelative:printer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{800011D8-8EE4-4CE4-879A-C2277F5526D8}|Printer\\Printer.csproj|f:\\gabi\\visual studio\\stackqueue7\\printer\\doc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{800011D8-8EE4-4CE4-879A-C2277F5526D8}|Printer\\Printer.csproj|solutionrelative:printer\\doc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C6B3EA3-285A-43CD-8F20-D111BC74EF52}|Concert\\Concert.csproj|f:\\gabi\\visual studio\\stackqueue7\\concert\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C6B3EA3-285A-43CD-8F20-D111BC74EF52}|Concert\\Concert.csproj|solutionrelative:concert\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0984E21E-A5C7-4495-807E-1B9FD224594B}|BrowserNavigation\\BrowserNavigation.csproj|f:\\gabi\\visual studio\\stackqueue7\\browsernavigation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0984E21E-A5C7-4495-807E-1B9FD224594B}|BrowserNavigation\\BrowserNavigation.csproj|solutionrelative:browsernavigation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B4E4FBB-407F-416E-B818-77E6A2CBBF8A}|ReverseTheWord\\ReverseTheWord.csproj|f:\\gabi\\visual studio\\stackqueue7\\reversetheword\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B4E4FBB-407F-416E-B818-77E6A2CBBF8A}|ReverseTheWord\\ReverseTheWord.csproj|solutionrelative:reversetheword\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\GABI\\Visual studio\\StackQueue7\\TechnicalCentre\\Program.cs",
+              "RelativeDocumentMoniker": "TechnicalCentre\\Program.cs",
+              "ToolTip": "F:\\GABI\\Visual studio\\StackQueue7\\TechnicalCentre\\Program.cs",
+              "RelativeToolTip": "TechnicalCentre\\Program.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAkwDsAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T18:10:31.509Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\GABI\\Visual studio\\StackQueue7\\BrowserNavigation\\Program.cs",
+              "RelativeDocumentMoniker": "BrowserNavigation\\Program.cs",
+              "ToolTip": "F:\\GABI\\Visual studio\\StackQueue7\\BrowserNavigation\\Program.cs",
+              "RelativeToolTip": "BrowserNavigation\\Program.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAQwEgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T17:51:31.086Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\GABI\\Visual studio\\StackQueue7\\Concert\\Program.cs",
+              "RelativeDocumentMoniker": "Concert\\Program.cs",
+              "ToolTip": "F:\\GABI\\Visual studio\\StackQueue7\\Concert\\Program.cs",
+              "RelativeToolTip": "Concert\\Program.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAQwFYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T17:43:38.279Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Doc.cs",
+              "DocumentMoniker": "F:\\GABI\\Visual studio\\StackQueue7\\Printer\\Doc.cs",
+              "RelativeDocumentMoniker": "Printer\\Doc.cs",
+              "ToolTip": "F:\\GABI\\Visual studio\\StackQueue7\\Printer\\Doc.cs",
+              "RelativeToolTip": "Printer\\Doc.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T17:30:20.771Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\GABI\\Visual studio\\StackQueue7\\Printer\\Program.cs",
+              "RelativeDocumentMoniker": "Printer\\Program.cs",
+              "ToolTip": "F:\\GABI\\Visual studio\\StackQueue7\\Printer\\Program.cs",
+              "RelativeToolTip": "Printer\\Program.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAQwGQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T17:29:53.257Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\GABI\\Visual studio\\StackQueue7\\ReverseTheWord\\Program.cs",
+              "RelativeDocumentMoniker": "ReverseTheWord\\Program.cs",
+              "ToolTip": "F:\\GABI\\Visual studio\\StackQueue7\\ReverseTheWord\\Program.cs",
+              "RelativeToolTip": "ReverseTheWord\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T17:27:07.847Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\GABI\\Visual studio\\StackQueue7\\Skobi\\Program.cs",
+              "RelativeDocumentMoniker": "Skobi\\Program.cs",
+              "ToolTip": "F:\\GABI\\Visual studio\\StackQueue7\\Skobi\\Program.cs",
+              "RelativeToolTip": "Skobi\\Program.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAQwA0AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T17:22:11.412Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

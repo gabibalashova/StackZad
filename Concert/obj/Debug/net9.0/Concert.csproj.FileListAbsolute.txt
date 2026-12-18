@@ -1,0 +1,14 @@
+F:\GABI\Visual studio\StackQueue7\Concert\bin\Debug\net9.0\Concert.exe
+F:\GABI\Visual studio\StackQueue7\Concert\bin\Debug\net9.0\Concert.deps.json
+F:\GABI\Visual studio\StackQueue7\Concert\bin\Debug\net9.0\Concert.runtimeconfig.json
+F:\GABI\Visual studio\StackQueue7\Concert\bin\Debug\net9.0\Concert.dll
+F:\GABI\Visual studio\StackQueue7\Concert\bin\Debug\net9.0\Concert.pdb
+F:\GABI\Visual studio\StackQueue7\Concert\obj\Debug\net9.0\Concert.GeneratedMSBuildEditorConfig.editorconfig
+F:\GABI\Visual studio\StackQueue7\Concert\obj\Debug\net9.0\Concert.AssemblyInfoInputs.cache
+F:\GABI\Visual studio\StackQueue7\Concert\obj\Debug\net9.0\Concert.AssemblyInfo.cs
+F:\GABI\Visual studio\StackQueue7\Concert\obj\Debug\net9.0\Concert.csproj.CoreCompileInputs.cache
+F:\GABI\Visual studio\StackQueue7\Concert\obj\Debug\net9.0\Concert.dll
+F:\GABI\Visual studio\StackQueue7\Concert\obj\Debug\net9.0\refint\Concert.dll
+F:\GABI\Visual studio\StackQueue7\Concert\obj\Debug\net9.0\Concert.pdb
+F:\GABI\Visual studio\StackQueue7\Concert\obj\Debug\net9.0\Concert.genruntimeconfig.cache
+F:\GABI\Visual studio\StackQueue7\Concert\obj\Debug\net9.0\ref\Concert.dll

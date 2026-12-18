@@ -1,0 +1,14 @@
+F:\GABI\Visual studio\StackQueue7\Skobi\bin\Debug\net9.0\Skobi.exe
+F:\GABI\Visual studio\StackQueue7\Skobi\bin\Debug\net9.0\Skobi.deps.json
+F:\GABI\Visual studio\StackQueue7\Skobi\bin\Debug\net9.0\Skobi.runtimeconfig.json
+F:\GABI\Visual studio\StackQueue7\Skobi\bin\Debug\net9.0\Skobi.dll
+F:\GABI\Visual studio\StackQueue7\Skobi\bin\Debug\net9.0\Skobi.pdb
+F:\GABI\Visual studio\StackQueue7\Skobi\obj\Debug\net9.0\Skobi.GeneratedMSBuildEditorConfig.editorconfig
+F:\GABI\Visual studio\StackQueue7\Skobi\obj\Debug\net9.0\Skobi.AssemblyInfoInputs.cache
+F:\GABI\Visual studio\StackQueue7\Skobi\obj\Debug\net9.0\Skobi.AssemblyInfo.cs
+F:\GABI\Visual studio\StackQueue7\Skobi\obj\Debug\net9.0\Skobi.csproj.CoreCompileInputs.cache
+F:\GABI\Visual studio\StackQueue7\Skobi\obj\Debug\net9.0\Skobi.dll
+F:\GABI\Visual studio\StackQueue7\Skobi\obj\Debug\net9.0\refint\Skobi.dll
+F:\GABI\Visual studio\StackQueue7\Skobi\obj\Debug\net9.0\Skobi.pdb
+F:\GABI\Visual studio\StackQueue7\Skobi\obj\Debug\net9.0\Skobi.genruntimeconfig.cache
+F:\GABI\Visual studio\StackQueue7\Skobi\obj\Debug\net9.0\ref\Skobi.dll

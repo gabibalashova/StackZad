@@ -1,0 +1,14 @@
+F:\GABI\Visual studio\StackQueue7\BrowserNavigation\bin\Debug\net9.0\BrowserNavigation.exe
+F:\GABI\Visual studio\StackQueue7\BrowserNavigation\bin\Debug\net9.0\BrowserNavigation.deps.json
+F:\GABI\Visual studio\StackQueue7\BrowserNavigation\bin\Debug\net9.0\BrowserNavigation.runtimeconfig.json
+F:\GABI\Visual studio\StackQueue7\BrowserNavigation\bin\Debug\net9.0\BrowserNavigation.dll
+F:\GABI\Visual studio\StackQueue7\BrowserNavigation\bin\Debug\net9.0\BrowserNavigation.pdb
+F:\GABI\Visual studio\StackQueue7\BrowserNavigation\obj\Debug\net9.0\BrowserNavigation.GeneratedMSBuildEditorConfig.editorconfig
+F:\GABI\Visual studio\StackQueue7\BrowserNavigation\obj\Debug\net9.0\BrowserNavigation.AssemblyInfoInputs.cache
+F:\GABI\Visual studio\StackQueue7\BrowserNavigation\obj\Debug\net9.0\BrowserNavigation.AssemblyInfo.cs
+F:\GABI\Visual studio\StackQueue7\BrowserNavigation\obj\Debug\net9.0\BrowserNavigation.csproj.CoreCompileInputs.cache
+F:\GABI\Visual studio\StackQueue7\BrowserNavigation\obj\Debug\net9.0\BrowserNavigation.dll
+F:\GABI\Visual studio\StackQueue7\BrowserNavigation\obj\Debug\net9.0\refint\BrowserNavigation.dll
+F:\GABI\Visual studio\StackQueue7\BrowserNavigation\obj\Debug\net9.0\BrowserNavigation.pdb
+F:\GABI\Visual studio\StackQueue7\BrowserNavigation\obj\Debug\net9.0\BrowserNavigation.genruntimeconfig.cache
+F:\GABI\Visual studio\StackQueue7\BrowserNavigation\obj\Debug\net9.0\ref\BrowserNavigation.dll
